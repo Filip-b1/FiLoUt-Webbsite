@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FiLoUt</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#0f0f0f; color:#fff; }
+    header { padding:20px; text-align:center; background:#111; border-bottom:1px solid #222; }
+    header h1 { margin:0; font-size:2.5rem; letter-spacing:2px; }
+    nav { text-align:center; padding:10px; background:#111; }
+    nav a { color:#aaa; margin:0 15px; text-decoration:none; }
+    nav a:hover { color:#fff; }
+    .hero { text-align:center; padding:60px 20px; }
+    .hero h2 { font-size:2rem; }
+    .products { display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:20px; padding:20px; max-width:1100px; margin:auto; }
+    .card { background:#1a1a1a; padding:15px; border-radius:10px; transition:0.3s; }
+    .card:hover { transform:translateY(-5px); }
+    .card img { width:100%; border-radius:10px; }
+    .card h3 { margin:10px 0; }
+    .price { color:#00ffcc; }
+    .btn { display:inline-block; margin-top:10px; padding:10px 15px; background:#00ffcc; color:#000; text-decoration:none; border-radius:5px; font-weight:bold; }
+    footer { text-align:center; padding:20px; background:#111; margin-top:30px; color:#777; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>FiLoUt</h1>
+  <p>Modern Streetwear by Filip</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#shop">Shop</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+  <h2>Elevate Your Style</h2>
+  <p>Discover the latest drops from FiLoUt</p>
+</section>
+
+<section id="shop" class="products">
+  <div class="card">
+    <img src="https://via.placeholder.com/300x300" alt="Product">
+    <h3>FiLoUt Hoodie</h3>
+    <p class="price">£49.99</p>
+    <a href="#" class="btn">Buy Now</a>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/300x300" alt="Product">
+    <h3>FiLoUt T-Shirt</h3>
+    <p class="price">£24.99</p>
+    <a href="#" class="btn">Buy Now</a>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/300x300" alt="Product">
+    <h3>FiLoUt Cap</h3>
+    <p class="price">£19.99</p>
+    <a href="#" class="btn">Buy Now</a>
+  </div>
+</section>
+
+<section id="contact" class="hero">
+  <h2>Contact</h2>
+  <p>Email: filo@yourbrand.com</p>
+</section>
+
+<footer>
+  <p>© 2026 FiLoUt | Created by Filip</p>
+</footer>
+
+</body>
+</html>
